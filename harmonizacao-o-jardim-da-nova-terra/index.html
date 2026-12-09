@@ -210,6 +210,18 @@
     .botao{font-size:19px;padding:15px 28px}
   }
 </style>
+<!-- Meta Pixel (Pixel Quantic Era) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','2083268869732420');
+fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2083268869732420&ev=PageView&noscript=1"></noscript>
+<!-- Fim do Meta Pixel -->
 </head>
 <body>
 <div class="barra"></div>
@@ -545,5 +557,13 @@
   <p class="direitos">© 2026 Quantic Era · Todos os direitos reservados.</p>
 </footer>
 <div class="barra"></div>
+<script>
+  // Meta Pixel: marca o clique nos botões que levam ao pagamento da Hotmart
+  document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.fbq){fbq('track','InitiateCheckout',{value:22.00,currency:'BRL',content_name:'Alquimia Interior: O Jardim da Nova Terra'});}
+    });
+  });
+</script>
 </body>
 </html>
