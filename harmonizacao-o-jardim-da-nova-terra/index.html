@@ -88,6 +88,10 @@
   .selo-preco span{font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
   .selo-preco strong{font-family:'Baloo 2',sans-serif;font-size:28px;line-height:1;color:var(--amarelo)}
 
+  .encerradas{display:inline-block;margin-top:30px;padding:12px 30px;border-radius:999px;background:rgba(255,216,77,.1);border:2px solid var(--amarelo);
+              font-family:'Baloo 2',sans-serif;font-weight:800;font-size:24px;line-height:1.2;color:var(--amarelo)}
+  .preco .encerradas{margin-top:0}
+
   /* identificação */
   .lista-dor{list-style:none;display:grid;gap:14px;margin-top:30px}
   .lista-dor li{background:rgba(255,250,245,.05);border-left:4px solid var(--vermelho);border-radius:12px;padding:16px 20px}
@@ -263,12 +267,9 @@ fbq('track','PageView');
       v.addEventListener('ratechange',function(){bs.forEach(function(x){x.classList.toggle('ativo',parseFloat(x.dataset.v)===v.playbackRate)});});})();
   </script>
 
-  <div class="selo-preco"><strong>R$ 22,00</strong></div>
-  <div class="cta-box" style="margin-top:22px">
-    <a class="botao" href="#participar">Quero cuidar do meu jardim</a>
-    <div class="info">Harmonização à distância · 21 a 28/12</div>
-  </div>
-  <div class="zap-box"><a class="zap" href="https://api.whatsapp.com/send?phone=5549999403322" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.2 16 5.2s11 4.7 11 10.6-4.9 10.6-11 10.6zm6-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>Fale comigo no WhatsApp</a></div>
+  <!-- Inscrições encerradas em 22/12/2026: aqui ficavam o preço e o botão de compra -->
+  <div class="encerradas">Inscrições encerradas</div>
+  <div class="zap-box"><a class="zap" href="https://api.whatsapp.com/send?phone=5549999403322" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.2 16 5.2s11 4.7 11 10.6-4.9 10.6-11 10.6zm6-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>Chamar no WhatsApp</a></div>
 </section>
 
 <!-- 2. IDENTIFICAÇÃO -->
@@ -481,9 +482,9 @@ fbq('track','PageView');
         <li>4 dias de ações de base, um para cada elemento</li>
         <li>Mapa do Jardim 2027</li>
       </ul>
-      <!-- Link do checkout da Hotmart (aqui e na chamada final) -->
-      <a class="botao" href="https://pay.hotmart.com/P108840358V" target="_blank" rel="noopener">Quero participar</a>
-      <div style="font-size:14px;opacity:.7;margin-top:12px">Inscrições até o dia 20/12</div>
+      <!-- Inscrições encerradas em 22/12/2026: aqui ficava o botão do checkout da Hotmart -->
+      <div class="encerradas">Inscrições encerradas</div>
+      <div class="zap-box"><a class="zap" href="https://api.whatsapp.com/send?phone=5549999403322" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.2 16 5.2s11 4.7 11 10.6-4.9 10.6-11 10.6zm6-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>Chamar no WhatsApp</a></div>
     </div>
   </div>
 </section>
@@ -536,10 +537,8 @@ fbq('track','PageView');
   <div class="wrap estreito" style="text-align:center">
     <h2>Que sementes você quer<br><span class="destaque">ver florescer em 2027?</span></h2>
     <p class="lead">Feche este ciclo cuidando da base, com os Dragões Elementais ao seu lado.</p>
-    <div class="selo-preco"><strong>R$ 22,00</strong></div>
-    <div class="cta-box" style="margin-top:22px">
-      <a class="botao" href="https://pay.hotmart.com/P108840358V" target="_blank" rel="noopener">Quero cuidar do meu jardim</a>
-    </div>
+    <div class="encerradas">Inscrições encerradas</div>
+    <div class="zap-box"><a class="zap" href="https://api.whatsapp.com/send?phone=5549999403322" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.2 16 5.2s11 4.7 11 10.6-4.9 10.6-11 10.6zm6-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>Chamar no WhatsApp</a></div>
   </div>
 </section>
 
