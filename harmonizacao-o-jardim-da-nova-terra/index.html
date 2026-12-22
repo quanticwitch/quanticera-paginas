@@ -18,7 +18,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,700;0,6..12,800;1,6..12,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Sora:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
     --noite:#100726; --branco:#FFFAF5; --sombra:#171717;
@@ -28,13 +28,13 @@
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{background:var(--noite);color:var(--branco);font-family:'Nunito Sans',sans-serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  body{background:var(--noite);font-synthesis-weight:none;color:var(--branco);font-family:'Sora',sans-serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
   img{max-width:100%;display:block}
   .barra{height:6px;background:var(--arco)}
   .wrap{max-width:960px;margin:0 auto;padding:0 22px}
   .estreito{max-width:720px}
   section{padding:48px 0}
-  h1,h2,h3{font-family:'Baloo 2',sans-serif;line-height:1.1}
+  h1,h2,h3{font-family:'Archivo Black',sans-serif;line-height:1.1}
   h2{font-size:clamp(30px,4.5vw,42px);font-weight:800;text-align:center;margin-bottom:14px}
   .chapeu{font-size:13px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:var(--azulc);text-align:center;margin-bottom:10px}
   .lead{text-align:center;opacity:.88;max-width:680px;margin:0 auto}
@@ -46,7 +46,7 @@
   .logo{height:26px;margin:0 auto}
   .hero{text-align:center;padding:40px 0 30px}
   .hero h1{font-size:clamp(38px,7vw,68px);font-weight:800;margin:8px 0 10px}
-  .hero .sub{font-family:'Baloo 2',sans-serif;font-weight:600;font-size:clamp(19px,2.6vw,24px);color:var(--amarelo)}
+  .hero .sub{font-family:'Archivo Black',sans-serif;font-weight:600;font-size:clamp(19px,2.6vw,24px);color:var(--amarelo)}
   .hero p.lead{margin-top:16px}
 
   /* VSL */
@@ -61,35 +61,35 @@
   .vsl video{object-fit:cover;background:#000}
   .vsl .capa-vsl{border:0;cursor:pointer;color:var(--branco);font:inherit;padding:20px 4% 20px 56%;background:linear-gradient(90deg,rgba(16,7,38,0) 45%,rgba(16,7,38,.5))}
   @media(max-width:760px){.vsl .capa-vsl strong{font-size:17px}.vsl .capa-vsl .play{width:60px;height:60px}}
-  .vsl .capa-vsl strong{font-family:'Baloo 2',sans-serif;font-size:22px;text-shadow:0 2px 12px rgba(0,0,0,.7)}
+  .vsl .capa-vsl strong{font-family:'Archivo Black',sans-serif;font-size:22px;text-shadow:0 2px 12px rgba(0,0,0,.7)}
   .vsl .capa-vsl:hover .play{transform:scale(1.08)}
   .vsl .play{transition:transform .15s}
   .vel{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-top:14px;font-size:14px}
   .vel[hidden]{display:none}
   .vel span{opacity:.75;margin-right:2px}
-  .vel button{font-family:'Baloo 2',sans-serif;font-weight:700;font-size:15px;color:var(--branco);background:rgba(168,85,247,.12);
+  .vel button{font-family:'Archivo Black',sans-serif;font-weight:700;font-size:15px;color:var(--branco);background:rgba(168,85,247,.12);
               border:1.5px solid rgba(168,85,247,.55);border-radius:999px;padding:4px 14px;cursor:pointer;transition:background .15s}
   .vel button:hover{background:rgba(168,85,247,.3)}
   .vel button.ativo{background:var(--violeta);border-color:var(--violeta)}
 
   /* botão */
   .cta-box{text-align:center;margin-top:34px}
-  .botao{display:inline-block;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:22px;color:var(--noite);text-decoration:none;
+  .botao{display:inline-block;font-family:'Archivo Black',sans-serif;font-weight:800;font-size:22px;color:var(--noite);text-decoration:none;
          background:linear-gradient(90deg,#FFD84D,#39D98A);padding:16px 38px;border-radius:999px;box-shadow:0 8px 30px rgba(57,217,138,.35);transition:transform .15s}
   .botao:hover{transform:translateY(-2px) scale(1.02)}
   .cta-box .info{font-size:15px;opacity:.75;margin-top:12px}
   /* botão do WhatsApp */
   .zap-box{text-align:center;margin-top:22px}
-  .zap{display:inline-flex;align-items:center;gap:10px;font-family:'Baloo 2',sans-serif;font-weight:700;font-size:17px;color:#fff;text-decoration:none;
+  .zap{display:inline-flex;align-items:center;gap:10px;font-family:'Archivo Black',sans-serif;font-weight:700;font-size:17px;color:#fff;text-decoration:none;
        padding:10px 24px;border-radius:999px;border:2px solid var(--verde);background:rgba(57,217,138,.08);transition:transform .15s,background .15s}
   .zap:hover{transform:translateY(-2px);background:rgba(57,217,138,.18)}
   .zap svg{width:22px;height:22px;fill:var(--verde);flex-shrink:0}
   .selo-preco{display:inline-flex;align-items:center;gap:9px;margin-top:30px;padding:7px 20px;border-radius:999px;background:rgba(255,216,77,.1);border:2px solid var(--amarelo)}
   .selo-preco span{font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
-  .selo-preco strong{font-family:'Baloo 2',sans-serif;font-size:28px;line-height:1;color:var(--amarelo)}
+  .selo-preco strong{font-family:'Archivo Black',sans-serif;font-size:28px;line-height:1;color:var(--amarelo)}
 
   .encerradas{display:inline-block;margin-top:30px;padding:12px 30px;border-radius:999px;background:rgba(255,216,77,.1);border:2px solid var(--amarelo);
-              font-family:'Baloo 2',sans-serif;font-weight:800;font-size:24px;line-height:1.2;color:var(--amarelo)}
+              font-family:'Archivo Black',sans-serif;font-weight:800;font-size:24px;line-height:1.2;color:var(--amarelo)}
   .preco .encerradas{margin-top:0}
 
   /* identificação */
@@ -97,7 +97,7 @@
   .lista-dor li{background:rgba(255,250,245,.05);border-left:4px solid var(--vermelho);border-radius:12px;padding:16px 20px}
   .lista-dor li:nth-child(2){border-color:var(--laranja)} .lista-dor li:nth-child(3){border-color:var(--amarelo)}
   .lista-dor li:nth-child(4){border-color:var(--verde)} .lista-dor li:nth-child(5){border-color:var(--azulc)}
-  .frase{font-family:'Baloo 2',sans-serif;font-weight:700;font-size:clamp(24px,3.6vw,34px);text-align:center;line-height:1.25;margin:22px auto 0;max-width:760px}
+  .frase{font-family:'Archivo Black',sans-serif;font-weight:700;font-size:clamp(24px,3.6vw,34px);text-align:center;line-height:1.25;margin:22px auto 0;max-width:760px}
   .frase span{background:var(--arco);-webkit-background-clip:text;background-clip:text;color:transparent}
 
   .dor{max-width:680px;margin:0 auto;text-align:center;opacity:.9}
@@ -114,7 +114,7 @@
   /* jardim */
   .jardim-passos{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px;text-align:center}
   .jardim-passos div{background:rgba(255,250,245,.05);border-radius:14px;padding:16px 12px;font-size:15px}
-  .jardim-passos div b{display:block;font-family:'Baloo 2',sans-serif;font-size:19px;color:var(--verde);margin-bottom:2px}
+  .jardim-passos div b{display:block;font-family:'Archivo Black',sans-serif;font-size:19px;color:var(--verde);margin-bottom:2px}
 
   .banner-jardim{margin:44px auto 0;max-width:960px;border-radius:24px;overflow:hidden;
        border:2px solid transparent;background:linear-gradient(var(--noite),var(--noite)) padding-box,var(--arco) border-box;
@@ -126,7 +126,7 @@
   .card{border-radius:20px;padding:24px 24px 22px;background:rgba(255,250,245,.05);border:2px solid var(--c)}
   .card .topo{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
   .card h3{font-size:32px;font-weight:800;color:var(--c)}
-  .card .palavra{font-family:'Baloo 2',sans-serif;font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:15px}
+  .card .palavra{font-family:'Archivo Black',sans-serif;font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:15px}
   .card .funcao{font-style:italic;opacity:.8;font-size:16px}
   .card .chakras{font-size:14px;margin-top:12px;padding-top:12px;border-top:1px dashed rgba(255,250,245,.3);opacity:.9}
   .card .chakras b{color:var(--c)}
@@ -147,7 +147,7 @@
   .linha-tempo::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:4px;border-radius:4px;background:linear-gradient(180deg,#FF4D6D,#FF8A3D,#FFD84D,#39D98A,#48D7FF,#4776FF,#A855F7)}
   .dia{position:relative;background:rgba(255,250,245,.05);border-radius:16px;padding:16px 20px;margin-bottom:14px}
   .dia::before{content:"";position:absolute;left:-30px;top:20px;width:16px;height:16px;border-radius:50%;background:var(--c,var(--violeta));box-shadow:0 0 12px var(--c,var(--violeta))}
-  .dia .data{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:21px;color:var(--c,var(--branco))}
+  .dia .data{font-family:'Archivo Black',sans-serif;font-weight:800;font-size:21px;color:var(--c,var(--branco))}
   .dia .kin{font-size:13px;letter-spacing:1px;text-transform:uppercase;opacity:.7;font-weight:700}
   .dia p{font-size:16px;margin-top:4px}
 
@@ -166,7 +166,7 @@
   .historia p+p{margin-top:14px}
   .preco{max-width:520px;margin:0 auto;text-align:center;border-radius:28px;padding:38px 30px;
          border:2px solid transparent;background:linear-gradient(#170b33,#170b33) padding-box,var(--arco) border-box;box-shadow:0 0 60px rgba(168,85,247,.25)}
-  .preco .valor{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:76px;line-height:1;margin:10px 0 4px}
+  .preco .valor{font-family:'Archivo Black',sans-serif;font-weight:800;font-size:76px;line-height:1;margin:10px 0 4px}
   .preco .valor small{font-size:30px;vertical-align:top;margin-right:4px}
   .preco ul{list-style:none;text-align:center;margin:22px 0 26px;display:grid;gap:8px;font-size:16px}
   .preco li::before{content:"✦ ";color:var(--amarelo)}
@@ -174,7 +174,7 @@
   /* como participar */
   .passos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px;counter-reset:p}
   .passos div{background:rgba(255,250,245,.05);border-radius:18px;padding:22px;position:relative;text-align:center}
-  .passos div::before{counter-increment:p;content:counter(p);font-family:'Baloo 2',sans-serif;font-weight:800;font-size:40px;line-height:1;color:var(--violeta);display:block;margin-bottom:6px}
+  .passos div::before{counter-increment:p;content:counter(p);font-family:'Archivo Black',sans-serif;font-weight:800;font-size:40px;line-height:1;color:var(--violeta);display:block;margin-bottom:6px}
   .passos p{font-size:16px}
 
   /* sobre */
@@ -194,9 +194,9 @@
   footer p{font-size:14px;opacity:.65;margin-top:12px}
   footer .direitos{font-size:12.5px;opacity:.5;margin-top:6px;margin-bottom:44px}
   .redes{margin-bottom:34px}
-  .redes .redes-titulo{font-family:'Baloo 2',sans-serif;font-weight:700;font-size:16px;opacity:.85;margin:0 0 12px}
+  .redes .redes-titulo{font-family:'Archivo Black',sans-serif;font-weight:700;font-size:16px;opacity:.85;margin:0 0 12px}
   .redes-botoes{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
-  .redes-botoes a{display:inline-flex;align-items:center;gap:8px;font-family:'Baloo 2',sans-serif;font-weight:700;font-size:15px;color:var(--branco);text-decoration:none;
+  .redes-botoes a{display:inline-flex;align-items:center;gap:8px;font-family:'Archivo Black',sans-serif;font-weight:700;font-size:15px;color:var(--branco);text-decoration:none;
                   padding:8px 18px;border-radius:999px;border:1.5px solid rgba(168,85,247,.55);background:rgba(168,85,247,.1);transition:background .15s,transform .15s}
   .redes-botoes a:hover{background:rgba(168,85,247,.28);transform:translateY(-2px)}
   .redes-botoes svg{width:18px;height:18px;fill:var(--branco);flex-shrink:0}
@@ -212,6 +212,11 @@
     .sobre .chapeu,.sobre h2{text-align:center!important}
     .historia{padding:24px}
     .botao{font-size:19px;padding:15px 28px}
+    .hero h1{font-size:34px}
+    .hero .sub{font-size:17px}
+    .hero .chapeu,.hero h1,.hero .sub{padding:0 14px}
+    .encerradas{font-size:18px;padding:12px 20px;white-space:nowrap}
+    .zap{font-size:15px;padding:10px 18px;white-space:nowrap}
   }
 </style>
 <!-- Meta Pixel (Pixel Quantic Era) -->
